@@ -87,6 +87,6 @@
 * **Infostart:** [профиль на сайте Infostart](https://infostart.ru/profile/348559/)
 * **GitHub:** [VladimirProgrammist1C](https://github.com/VladimirProgrammist1C)
 * **Gitflic** [vladimirprogrammist1c](https://gitflic.ru/user/vladimirprogrammist1c)
-* **Gitverse**[VladimirBessonov](https://gitverse.ru/VladimirBessonov)
+* **Gitverse** [VladimirBessonov](https://gitverse.ru/VladimirBessonov)
 * **VK:** [сообщество "Автоматизация бизнес-процессов"](https://vk.ru/club230942526)
 * **Rutube:** [видеоматериалы](https://rutube.ru/channel/766472/playlists/)
